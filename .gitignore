@@ -1,0 +1,27 @@
+# Arquivos de Sistema Operacional
+.DS_Store
+Thumbs.db
+
+# Editores e IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs e arquivos temporários
+*.log
+*.tmp
+*.bak
+
+# Credenciais e Segredos (IMPORTANTE)
+.env
+.env.local
+*.pem
+*.key
+config.json
+
+# Dependências (caso use Node, Python, etc)
+node_modules/
+venv/
+__pycache__/
+*.pyc

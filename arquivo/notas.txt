@@ -1,0 +1,11 @@
+https://share.gemini.google/GQ2dT1rpk9QF
+A minha VPS serve várias apps, (ver index3 e default) 
+algums das quais  (sol, espec, vodafone, bal) requerem autenticação.  
+Esta é feita app a app, seguindo o modelo traduzido 
+nos restantes quatro ficheiros anexos: 
+inicam uma sessão e validam o utilizador 
+de acordo com critérios próprios. 
+
+Gostaria de "comunizar" o início de sessão, numa app intermédia, 
+que passaria depois os dados da sessão a cada app 
+para que esta fizesse a validação. 
